@@ -170,6 +170,13 @@
 }
 
 @media (max-width: 991.98px) {
+    .qcm-dashboard-page .page-wrapper {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
     .qcm-dashboard-page .header-mobile {
         position: relative;
         z-index: 4;
@@ -191,8 +198,10 @@
     .qcm-dashboard-page .page-container {
         top: auto;
         padding-left: 0;
-        min-height: 100vh;
-        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        flex: 1 0 auto;
+        min-height: 0;
     }
 
     .qcm-dashboard-page .header-desktop {
@@ -250,8 +259,8 @@
 
     .qcm-dashboard-page .main-content {
         padding-top: 26px;
-        min-height: calc(100vh - 64px);
-        min-height: calc(100dvh - 64px);
+        flex: 1 0 auto;
+        min-height: 0;
     }
 
     .qcm-dashboard-page .overview-wrap {
