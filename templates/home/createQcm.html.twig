@@ -1,17 +1,26 @@
 <!DOCTYPE html>
-<html>
+<html lang="fr">
     <head>
-        <link rel="stylesheet" type="text/css" href="bootstrap/css/bootstrap.min.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Affichage des questions</title>
+        <link rel="stylesheet" href="/dashboard/vendor/bootstrap-4.1/bootstrap.min.css">
+        <link rel="stylesheet" href="/dashboard/css/responsive.css">
     </head>
-    <body>
-        <h1 id="test">Affichage des questions</h1>
-        <br><br>
-        <form id="formCreateQcm" action="{{ path('CreateQcm') }}" method="post">
-            <p>{% for question in questions %}</p>
-                <input type="checkbox" name="idQuestion[]" value="{{ question.id }}"> {{ question.content }}
-            {% endfor %}
-            <br>
-            <input type="submit" value="Submit">
-        </form>
+    <body class="qcm-question-page">
+        <main class="qcm-question-layout">
+            <h1 id="test">Affichage des questions</h1>
+            <form id="formCreateQcm" action="{{ path('CreateQcm') }}" method="post">
+                <div class="qcm-question-list">
+                    {% for question in questions %}
+                        <label class="qcm-question-option">
+                            <input type="checkbox" name="idQuestion[]" value="{{ question.id }}">
+                            <span>{{ question.content }}</span>
+                        </label>
+                    {% endfor %}
+                </div>
+                <input type="submit" value="Submit">
+            </form>
+        </main>
     </body>
 </html>
