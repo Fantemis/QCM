@@ -1,0 +1,299 @@
+/*
+ * Layout adaptations for QCM's existing templates.
+ * Loaded last; the original dashboard theme and its JavaScript stay intact.
+ */
+
+/* The login template retains its original classes and optional theme. */
+.qcm-login-page {
+    margin: 0;
+}
+
+.qcm-login-page .limiter,
+.qcm-login-page .container-login100,
+.qcm-login-page .wrap-login100,
+.qcm-login-page .login100-form,
+.qcm-login-page .wrap-input100,
+.qcm-login-page .input100,
+.qcm-login-page .container-login100-form-btn,
+.qcm-login-page .wrap-login100-form-btn,
+.qcm-login-page .login100-form-btn {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.qcm-login-page .container-login100 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: clamp(12px, 4vw, 36px);
+    background-size: cover;
+    background-position: center;
+}
+
+.qcm-login-page .wrap-login100 {
+    width: 100%;
+    max-width: 500px;
+    padding-inline: clamp(16px, 7vw, 55px);
+    padding-block: clamp(24px, 7vw, 65px) clamp(24px, 6vw, 54px);
+}
+
+.qcm-login-page .login100-form,
+.qcm-login-page .wrap-input100,
+.qcm-login-page .input100,
+.qcm-login-page .container-login100-form-btn,
+.qcm-login-page .wrap-login100-form-btn,
+.qcm-login-page .login100-form-btn {
+    width: 100%;
+}
+
+.qcm-login-page .login100-form-title {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.qcm-login-page .wrap-input100 {
+    margin-block-end: 16px;
+}
+
+.qcm-login-page .input100,
+.qcm-login-page .login100-form-btn {
+    display: block;
+    min-height: 44px;
+    font-size: max(16px, 1em);
+}
+
+.qcm-login-page .text-left {
+    overflow-wrap: anywhere;
+}
+
+.qcm-login-page .text-left p {
+    margin-block: 0 16px;
+}
+
+/* Question listing and selection share a fluid reading width. */
+.qcm-question-page .qcm-question-layout {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    padding: clamp(16px, 4vw, 40px);
+    margin-inline: auto;
+}
+
+.qcm-question-layout h1 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    line-height: 1.2;
+    margin-block: 0 1.4rem;
+    overflow-wrap: anywhere;
+}
+
+.qcm-question-layout .qcm-question-list {
+    display: grid;
+    gap: 12px;
+    max-width: 100%;
+    margin-block: 0 24px;
+    overflow-wrap: anywhere;
+}
+
+.qcm-question-layout ul.qcm-question-list {
+    padding-inline-start: 1.5rem;
+}
+
+.qcm-question-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 44px;
+    max-width: 100%;
+    padding-block: 8px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.qcm-question-option input[type="checkbox"] {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+    margin-top: 2px;
+}
+
+.qcm-question-option span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.qcm-question-layout input[type="submit"] {
+    min-height: 44px;
+    min-width: 100px;
+    max-width: 100%;
+    padding-inline: 16px;
+}
+
+.qcm-debug {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.qcm-debug pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+/* Dashboard: mobile drawer and header fit the active viewport. */
+.qcm-dashboard-page .account-item > .content,
+.qcm-dashboard-page .account-dropdown .info .content {
+    overflow-wrap: anywhere;
+}
+
+.qcm-dashboard-page .header-mobile .hamburger {
+    flex: 0 0 auto;
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.qcm-dashboard-page .header-mobile .logo {
+    min-width: 0;
+    max-width: calc(100% - 60px);
+}
+
+.qcm-dashboard-page .header-mobile .logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.qcm-dashboard-page .header-mobile .navbar-mobile a {
+    min-height: 44px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 991.98px) {
+    .qcm-dashboard-page .header-mobile {
+        position: relative;
+        z-index: 4;
+    }
+
+    .qcm-dashboard-page .header-mobile .navbar-mobile {
+        position: static;
+        max-height: 60vh;
+        max-height: 60dvh;
+        overflow-x: hidden;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .qcm-dashboard-page .header-mobile .navbar-mobile__list {
+        margin-block-end: 0;
+    }
+
+    .qcm-dashboard-page .page-container {
+        top: auto;
+        padding-left: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+    }
+
+    .qcm-dashboard-page .header-desktop {
+        position: relative;
+        height: auto;
+        min-height: 64px;
+    }
+
+    .qcm-dashboard-page .header-desktop .section__content {
+        position: static;
+        transform: none;
+        padding: 9px 0;
+    }
+
+    .qcm-dashboard-page .header-wrap {
+        flex-direction: row;
+        justify-content: flex-end;
+        min-width: 0;
+    }
+
+    .qcm-dashboard-page .form-header:empty {
+        display: none;
+    }
+
+    .qcm-dashboard-page .header-button {
+        justify-content: flex-end;
+        margin-top: 0;
+        min-width: 0;
+    }
+
+    .qcm-dashboard-page .account-wrap {
+        max-width: 100%;
+    }
+
+    .qcm-dashboard-page .account-dropdown {
+        min-width: 0;
+        width: min(305px, calc(100vw - 30px));
+        max-width: calc(100vw - 30px);
+        top: calc(100% + 10px);
+    }
+
+    .qcm-dashboard-page .account-dropdown .info {
+        padding: 16px;
+    }
+
+    .qcm-dashboard-page .account-dropdown .info .image {
+        width: 48px;
+        height: 48px;
+    }
+
+    .qcm-dashboard-page .account-dropdown .info .content {
+        margin-left: 48px;
+        padding-top: 0;
+    }
+
+    .qcm-dashboard-page .main-content {
+        padding-top: 26px;
+        min-height: calc(100vh - 64px);
+        min-height: calc(100dvh - 64px);
+    }
+
+    .qcm-dashboard-page .overview-wrap {
+        align-items: flex-start;
+    }
+
+    .qcm-dashboard-page .overview-wrap h2 {
+        font-size: clamp(1.5rem, 4vw, 2rem);
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .qcm-dashboard-page .menu-sidebar {
+        width: 240px;
+    }
+
+    .qcm-dashboard-page .page-container {
+        padding-left: 240px;
+    }
+
+    .qcm-dashboard-page .header-desktop {
+        left: 240px;
+    }
+
+    .qcm-dashboard-page .menu-sidebar .logo,
+    .qcm-dashboard-page .navbar-sidebar,
+    .qcm-dashboard-page .section__content--p30 {
+        padding-inline: 20px;
+    }
+
+    .qcm-dashboard-page .header-wrap .account-item > .content {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .qcm-question-layout input[type="submit"] {
+        width: 100%;
+    }
+
+    .qcm-dashboard-page .header-mobile .navbar-mobile-sub__list {
+        padding-left: 12px;
+    }
+}
